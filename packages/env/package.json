@@ -1,6 +1,6 @@
 {
   "name": "@best-shot/env",
-  "version": "0.6.2",
+  "version": "0.7.0",
   "license": "MIT",
   "author": {
     "name": "Eric Chen"
@@ -22,16 +22,32 @@
   "bugs": {
     "url": "https://github.com/best-shot/best-shot/issues"
   },
-  "main": "index.mjs",
+  "main": "dist/index.mjs",
   "type": "module",
+  "types": "dist/index.d.mts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "default": "./dist/index.mjs"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "prepack": "tsdown",
+    "prepare": "tsdown"
+  },
   "dependencies": {
     "@ltd/j-toml": "^1.38.0",
     "chalk": "catalog:",
     "ini": "catalog:",
     "yaml": "catalog:"
   },
+  "devDependencies": {
+    "@types/ini": "^4.1.1",
+    "tsdown": "^0.23.7"
+  },
   "engines": {
-    "node": "^24.0.0"
+    "node": "^26.0.0"
   },
   "publishConfig": {
     "access": "public",

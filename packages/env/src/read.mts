@@ -5,7 +5,19 @@ import { parse as tomlParse } from '@ltd/j-toml';
 import { decode as iniParse } from 'ini';
 import { parse as yamlParse } from 'yaml';
 
-function tryReadFileWithParsers(base, name, ext, parser) {
+export interface ConfigFile<T = unknown> {
+  filePath: string;
+  config: T;
+}
+
+type Parser = (content: string) => unknown;
+
+function tryReadFileWithParsers(
+  base: string,
+  name: string,
+  ext: string,
+  parser: Parser,
+): ConfigFile | false {
   const filePath = resolve(base, `${name}${ext}`);
 
   try {
@@ -20,15 +32,15 @@ function tryReadFileWithParsers(base, name, ext, parser) {
   }
 }
 
-const candidates = [
+const candidates: ReadonlyArray<{ ext: string; parser: Parser }> = [
   { ext: '.toml', parser: (str) => tomlParse(str, { bigint: false }) },
   { ext: '.yaml', parser: yamlParse },
   { ext: '.yml', parser: yamlParse },
-  { ext: '.ini', parser: iniParse },
+  { ext: '.ini', parser: (str) => iniParse(str) },
   { ext: '.json', parser: JSON.parse },
 ];
 
-export function readConfig(base, name) {
+export function readConfig(base: string, name: string): ConfigFile | false {
   for (const { ext, parser } of candidates) {
     const result = tryReadFileWithParsers(base, name, ext, parser);
 

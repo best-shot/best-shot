@@ -546,7 +546,7 @@ importers:
         specifier: ^5.0.0
         version: 5.0.0(svgo@4.1.0)(webpack@5.113.0)
       svgo:
-        specifier: ^4.0.2
+        specifier: ^4.1.0
         version: 4.1.0
       svgo-config:
         specifier: ^0.10.0

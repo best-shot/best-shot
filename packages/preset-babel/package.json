@@ -34,7 +34,7 @@
   "main": "index.mjs",
   "type": "module",
   "dependencies": {
-    "@babel/preset-typescript": "^8.0.7",
+    "@babel/preset-typescript": "^8.1.5",
     "babel-loader": "^10.1.1",
     "babel-preset-evergreen": "^0.12.1",
     "browserslist": "catalog:",

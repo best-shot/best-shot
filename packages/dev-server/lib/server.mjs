@@ -29,6 +29,7 @@ export class DevServer extends WebpackDevServer {
     options.hot ??= 'only';
     options.static ??= false;
     options.allowedHosts ??= ['all'];
+    options.allowedOrigins ??= 'all';
 
     if (options.port === 443) {
       options.server ??= {};

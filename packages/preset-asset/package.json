@@ -36,7 +36,7 @@
   "main": "index.mjs",
   "type": "module",
   "dependencies": {
-    "@napi-rs/image": "^1.16.0",
+    "@napi-rs/image": "^1.16.1",
     "@sindresorhus/transliterate": "^3.1.0",
     "@volue/wasm-codecs-gifsicle": "^1.0.0",
     "ext-to-regexp": "catalog:",
@@ -46,7 +46,7 @@
     "@best-shot/core": "workspace:^"
   },
   "engines": {
-    "node": "^24.0.0"
+    "node": "^26.0.0"
   },
   "publishConfig": {
     "access": "public",

@@ -261,6 +261,7 @@ overrides:
   '@into-mini/sfc-transformer': ^0.6.9
   '@into-mini/vue-mini-patch': ^0.4.8
   eslint: ^10.15.0
+  terser: ^5.51.4
 
 pnpmfileChecksum: sha256-SLcNPKCc/uxkkGN9gRhySgpUAuULJIsqVEbSTbagx4M=
 
@@ -6097,8 +6098,8 @@ packages:
       uglify-js:
         optional: true
 
-  terser@5.51.2:
-    resolution: {integrity: sha512-bWnjSNscmuI+GJze6ZupnHP8G/cTcsJF+bXCeQknk2SHQsgbNJnLrqiH9jZ2W4STPVXH2mDKKRX3iwPhc9Cn/Q==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -10370,7 +10371,7 @@ snapshots:
       entities: 4.5.0
       param-case: 3.0.4
       relateurl: 0.2.7
-      terser: 5.51.2
+      terser: 5.51.4
     optional: true
 
   htmlparser2@9.1.0:
@@ -11236,7 +11237,7 @@ snapshots:
     dependencies:
       jest-worker: 27.5.1
       schema-utils: 4.8.5(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.3.0)(webpack@5.113.0)
-      terser: 5.51.2
+      terser: 5.51.4
       webpack: 5.113.0(@napi-rs/image@1.16.1)(clean-css@5.3.3)(cssnano@9.9.0(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@7.2.0)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(svgo@4.1.0)(webpack-cli@7.3.3)(webpack-dev-server@6.3.0)
     optionalDependencies:
       '@napi-rs/image': 1.16.1
@@ -11256,7 +11257,7 @@ snapshots:
     dependencies:
       jest-worker: 27.5.1
       schema-utils: 4.8.5(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.3.0)(webpack@5.113.0)
-      terser: 5.51.2
+      terser: 5.51.4
       webpack: 5.113.0(@napi-rs/image@1.16.1)(clean-css@5.3.3)(cssnano@9.9.0(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@7.2.0)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(svgo@4.1.0)(webpack-cli@7.3.3)(webpack-dev-server@6.3.0)
     optionalDependencies:
       '@napi-rs/image': 1.16.1
@@ -11276,7 +11277,7 @@ snapshots:
     dependencies:
       jest-worker: 27.5.1
       schema-utils: 4.8.5(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.3.0)(webpack@5.113.0)
-      terser: 5.51.2
+      terser: 5.51.4
       webpack: 5.113.0(@napi-rs/image@1.16.1)(clean-css@5.3.3)(cssnano@9.9.0(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@7.2.0)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(svgo@4.1.0)(webpack-cli@7.3.3)(webpack-dev-server@6.3.0)
     optionalDependencies:
       '@napi-rs/image': 1.16.1
@@ -11296,7 +11297,7 @@ snapshots:
     dependencies:
       jest-worker: 27.5.1
       schema-utils: 4.8.5(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack-dev-server@6.3.0)(webpack@5.113.0)
-      terser: 5.51.2
+      terser: 5.51.4
       webpack: 5.113.0(@napi-rs/image@1.16.1)(clean-css@5.3.3)(cssnano@9.9.0(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@7.2.0)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(svgo@4.1.0)(webpack-cli@7.3.3)(webpack-dev-server@6.3.0)
     optionalDependencies:
       '@napi-rs/image': 1.16.1
@@ -12746,7 +12747,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.8.3(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.3)(webpack-dev-server@6.3.0)(webpack@5.113.0)
-      terser: 5.51.2
+      terser: 5.51.4
       webpack: 5.113.0(@napi-rs/image@1.16.1)(clean-css@5.3.3)(cssnano@9.9.0(postcss@8.5.35))(csso@5.0.5)(html-minifier-terser@7.2.0)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(svgo@4.1.0)(webpack-cli@7.3.3)(webpack-dev-server@6.3.0)
     optionalDependencies:
       clean-css: 5.3.3
@@ -12760,7 +12761,7 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  terser@5.51.2:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.19.0

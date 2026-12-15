@@ -36,6 +36,7 @@ configDependencies:
 
 minimumReleaseAgeExclude:
   - '@best-shot/vue-loader'
+  - minimizer-webpack-plugin
   - postcss-preset-evergreen
   - babel-preset-evergreen
   - postcss-loader

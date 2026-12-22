@@ -1,6 +1,6 @@
 {
   "name": "@best-shot/preset-babel",
-  "version": "0.19.2",
+  "version": "0.19.3",
   "description": "A `best-shot` preset for babel compiler",
   "license": "MIT",
   "author": {
@@ -34,7 +34,7 @@
   "main": "index.mjs",
   "type": "module",
   "dependencies": {
-    "@babel/preset-typescript": "^8.1.5",
+    "@babel/preset-typescript": "^8.1.8",
     "babel-loader": "^10.1.1",
     "babel-preset-evergreen": "^0.12.1",
     "browserslist": "catalog:",

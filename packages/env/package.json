@@ -1,6 +1,6 @@
 {
   "name": "@best-shot/env",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "license": "MIT",
   "author": {
     "name": "Eric Chen"
@@ -44,7 +44,7 @@
   },
   "devDependencies": {
     "@types/ini": "^4.1.1",
-    "tsdown": "^0.23.10"
+    "tsdown": "^0.23.11"
   },
   "engines": {
     "node": "^26.0.0"

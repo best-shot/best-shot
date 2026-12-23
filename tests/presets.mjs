@@ -1,6 +1,12 @@
+import { mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { Script } from 'node:vm';
+
 import { builtIn } from '@best-shot/core/built-in/index.mjs';
 import { BestShot } from '@best-shot/core/index.mjs';
 import test from 'ava';
+import webpack from 'webpack';
 
 test('Right presets enum', (t) => {
   const io = new BestShot();
@@ -94,9 +100,17 @@ test('Web defaults: resource hints and performance hints enabled', async (t) => 
   t.is(config.performance.hints, 'stats');
 });
 
-test('importMeta uses the non-deprecated object form', async (t) => {
+test('importMeta uses the non-deprecated object form only for ESM output', async (t) => {
   const web = await new BestShot().setup();
-  t.deepEqual(web.toConfig().module.parser.javascript.importMeta, {
+  t.is(web.toConfig().module.parser.javascript.importMeta, true);
+  t.false(
+    Object.hasOwn(web.toConfig().module.parser.javascript, 'importMetaContext'),
+  );
+
+  const esm = await new BestShot().setup({
+    config: { output: { module: true } },
+  });
+  t.deepEqual(esm.toConfig().module.parser.javascript.importMeta, {
     webpackContext: true,
   });
 
@@ -105,8 +119,56 @@ test('importMeta uses the non-deprecated object form', async (t) => {
   });
   t.is(node.toConfig().module.parser.javascript.importMeta, false);
   t.false(
-    Object.hasOwn(node.toConfig().module.parser.javascript, 'importMetaContext'),
+    Object.hasOwn(
+      node.toConfig().module.parser.javascript,
+      'importMetaContext',
+    ),
   );
+});
+
+test('classic script bundle has no native import.meta', async (t) => {
+  const dir = await mkdtemp(join(tmpdir(), 'best-shot-import-meta-'));
+  const entry = join(dir, 'entry.js');
+  const outputPath = join(dir, 'dist');
+
+  try {
+    await writeFile(
+      entry,
+      [
+        'export const hot = import.meta.hot;',
+        'export const watching = import.meta.env.WATCHING;',
+        'export const ctx = import.meta.webpackContext("./", { recursive: false });',
+      ].join('\n'),
+    );
+
+    const chain = await new BestShot().setup({ mode: 'development' });
+    const config = {
+      ...chain.toConfig(),
+      entry,
+      output: { ...chain.toConfig().output, path: outputPath },
+      cache: false,
+    };
+
+    const stats = await new Promise((resolve, reject) => {
+      webpack(config, (error, result) =>
+        error ? reject(error) : resolve(result),
+      );
+    });
+
+    t.false(stats.hasErrors(), stats.toString());
+
+    const scripts = (await readdir(outputPath)).filter((file) =>
+      file.endsWith('.js'),
+    );
+    t.true(scripts.length > 0);
+
+    for (const file of scripts) {
+      const code = await readFile(join(outputPath, file), 'utf8');
+      t.notThrows(() => new Script(code), file);
+    }
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
 });
 
 test('output.html options pass through and merge with integrity', async (t) => {

@@ -188,15 +188,22 @@ export function apply({ cwd, config }) {
     );
 
     // 5.109 deprecated `importMetaContext` in favour of the object form of
-    // `importMeta`. Omitted fields stay enabled, so the object below keeps
-    // every `import.meta` field (including webpackContext) on the web side;
+    // `importMeta`. The object form (like "preserve-unknown") makes webpack
+    // emit `Object.create(import.meta)` per module, which is a syntax error
+    // in classic script bundles (output.module false). Use the object form
+    // only for ESM output; otherwise `true` keeps every field enabled
+    // (including webpackContext) without emitting native `import.meta`.
     // `false` keeps them all off for node — matching the old semantics where
     // `importMeta: false` short-circuited webpackContext too.
     chain.module.parser.javascript({
       amd: false,
       requireJs: false,
       system: false,
-      importMeta: isNode ? false : { webpackContext: true },
+      importMeta: isNode
+        ? false
+        : useModule
+          ? { webpackContext: true }
+          : true,
       // 5.109: report constructs that break at runtime in strict mode when
       // emitted as ESM. webpack already defaults to "warn"; expose it as a
       // configurable option so projects can escalate or disable it.

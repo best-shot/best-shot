@@ -1,4 +1,4 @@
-import { createRequire } from 'node:module';
+import { createHash } from 'node:crypto';
 
 function css([input]) {
   return input;
@@ -47,6 +47,193 @@ class HtmlPagePlugin {
   }
 }
 
+const PLUGIN_NAME = 'RuntimeIntegrityPlugin';
+const HASH_FUNC = 'sha384';
+// Same length as `sha384-<64 base64 chars>` so swapping a placeholder for the
+// final digest never shifts offsets in the runtime source.
+const PLACEHOLDER_PREFIX = '*-*-*-CHUNK-SRI-HASH-';
+
+function sriDigest(source) {
+  return `${HASH_FUNC}-${createHash(HASH_FUNC).update(source).digest('base64')}`;
+}
+
+function makePlaceholder(id) {
+  return sriDigest(`${PLACEHOLDER_PREFIX}${id}`);
+}
+
+function getJsFile(chunk) {
+  return [...chunk.files].find((file) => /\.m?js$/i.test(file));
+}
+
+function getChunkAssets(compilation, assets) {
+  return [...compilation.chunks]
+    .filter((chunk) => chunk.id !== null && chunk.id !== undefined)
+    .map((chunk) => ({ id: String(chunk.id), file: getJsFile(chunk) }))
+    .filter(({ file }) => file && Object.hasOwn(assets, file));
+}
+
+function replaceInAssets(compiler, compilation, assets, from, to) {
+  if (!from || from === to) return;
+  const { ReplaceSource } = compiler.webpack.sources;
+
+  for (const [name, asset] of Object.entries(assets)) {
+    const source = asset.source();
+    if (typeof source === 'string' && source.includes(from)) {
+      const replaced = new ReplaceSource(asset, name);
+      let index = source.indexOf(from);
+      while (index !== -1) {
+        replaced.replace(index, index + from.length - 1, to);
+        index = source.indexOf(from, index + from.length);
+      }
+      compilation.updateAsset(name, replaced);
+    }
+  }
+}
+
+function addIntegrity(compilation, assets, file, integrity) {
+  const asset = assets[file];
+  if (!asset) return;
+
+  compilation.updateAsset(file, asset, (info) => {
+    if (!info) return undefined;
+    const current = info.contenthash;
+    const list = Array.isArray(current) ? current : current ? [current] : [];
+    return list.includes(integrity)
+      ? info
+      : { ...info, contenthash: [...list, integrity] };
+  });
+}
+
+// webpack's native `output.html.integrity` only covers static tags. Dynamic
+// chunks need `__webpack_require__.sriHashes` in the runtime. Compute those
+// digests from the JS asset of each chunk and cooperate with
+// `RealContentHashPlugin` so they always match the final emitted bytes.
+class RuntimeIntegrityPlugin {
+  apply(compiler) {
+    const { Compilation, RuntimeGlobals, Template } = compiler.webpack;
+    const crossOrigin =
+      compiler.options.output.crossOriginLoading || 'anonymous';
+
+    compiler.hooks.thisCompilation.tap(
+      { name: PLUGIN_NAME, stage: -10000 },
+      (compilation) => {
+        const integrityByChunkId = new Map();
+        const chunkIdByIntegrity = new Map();
+        const { mainTemplate } = compilation;
+
+        mainTemplate.hooks.localVars.tap(PLUGIN_NAME, (source, chunk) => {
+          const included = chunk.getChunkMaps(false).hash;
+          const ids = Object.keys(included);
+          if (ids.length === 0) return source;
+
+          const hashes = {};
+          for (const id of ids) {
+            const placeholder = makePlaceholder(id);
+            hashes[id] = placeholder;
+            integrityByChunkId.set(id, placeholder);
+            chunkIdByIntegrity.set(placeholder, id);
+          }
+
+          return Template.asString([
+            source,
+            `${RuntimeGlobals.require}.sriHashes = ${JSON.stringify(hashes)};`,
+          ]);
+        });
+
+        mainTemplate.hooks.jsonpScript.tap(PLUGIN_NAME, (source) =>
+          Template.asString([
+            source,
+            `script.integrity = ${RuntimeGlobals.require}.sriHashes[chunkId];`,
+            `script.crossOrigin = ${JSON.stringify(crossOrigin)};`,
+          ]),
+        );
+
+        // Only JS preloads share the map's JS digests; CSS preload links are
+        // for a different asset and must not receive a JS integrity attribute.
+        mainTemplate.hooks.linkPreload.tap(PLUGIN_NAME, (source) =>
+          source.includes('link.as = "style"')
+            ? source
+            : Template.asString([
+                source,
+                `link.integrity = ${RuntimeGlobals.require}.sriHashes[chunkId];`,
+                `link.crossOrigin = ${JSON.stringify(crossOrigin)};`,
+              ]),
+        );
+
+        // `RealContentHashPlugin` may rewrite asset content and rename files
+        // after the runtime hashes were filled in. Hand it the recomputed
+        // integrity for any digest that appears in `assetInfo.contenthash`.
+        compiler.webpack.optimize.RealContentHashPlugin.getCompilationHooks(
+          compilation,
+        ).updateHash.tap(PLUGIN_NAME, (content, oldHash) => {
+          const id = chunkIdByIntegrity.get(oldHash);
+          if (id === undefined || !content[0]) return undefined;
+
+          const integrity = sriDigest(content[0]);
+          chunkIdByIntegrity.delete(oldHash);
+          chunkIdByIntegrity.set(integrity, id);
+          integrityByChunkId.set(id, integrity);
+          return integrity;
+        });
+
+        compilation.hooks.processAssets.tap(
+          {
+            name: PLUGIN_NAME,
+            stage: Compilation.PROCESS_ASSETS_STAGE_OPTIMIZE_INLINE,
+          },
+          (assets) => {
+            for (const { id, file } of getChunkAssets(compilation, assets)) {
+              const integrity = sriDigest(assets[file].source());
+              const previous = integrityByChunkId.get(id);
+              if (previous) chunkIdByIntegrity.delete(previous);
+              integrityByChunkId.set(id, integrity);
+              chunkIdByIntegrity.set(integrity, id);
+              replaceInAssets(
+                compiler,
+                compilation,
+                assets,
+                previous,
+                integrity,
+              );
+              addIntegrity(compilation, assets, file, integrity);
+            }
+          },
+        );
+
+        // Final guarantee: after `RealContentHashPlugin` has settled every
+        // asset's name and bytes, each sriHashes entry must equal the digest of
+        // that chunk's final JS. Runs before `HtmlModulesPlugin` resolves HTML
+        // integrity sentinels so the page sees these same bytes.
+        compilation.hooks.processAssets.tapPromise(
+          {
+            name: PLUGIN_NAME,
+            stage: Compilation.PROCESS_ASSETS_STAGE_OPTIMIZE_HASH + 1,
+            before: 'HtmlModulesPlugin',
+          },
+          async (assets) => {
+            for (const { id, file } of getChunkAssets(compilation, assets)) {
+              const integrity = sriDigest(assets[file].source());
+              const previous = integrityByChunkId.get(id);
+              if (previous !== integrity) {
+                if (previous) chunkIdByIntegrity.delete(previous);
+                integrityByChunkId.set(id, integrity);
+                chunkIdByIntegrity.set(integrity, id);
+                replaceInAssets(
+                  compiler,
+                  compilation,
+                  assets,
+                  previous || makePlaceholder(id),
+                  integrity,
+                );
+              }
+            }
+          },
+        );
+      },
+    );
+  }
+}
+
 export async function setHtml(chain) {
   const mode = chain.get('mode');
 
@@ -82,9 +269,7 @@ export async function setHtml(chain) {
   chain.output.crossOriginLoading('anonymous');
   // Native HTML integrity only covers static tags. The plugin adds runtime
   // SRI hashes for chunks loaded on demand via dynamic import().
-  const require = createRequire(import.meta.url);
-  const { SubresourceIntegrityPlugin } = require('webpack-subresource-integrity');
-  chain.plugin('subresource-integrity').use(SubresourceIntegrityPlugin);
+  chain.plugin('subresource-integrity').use(RuntimeIntegrityPlugin);
 
   const currentHtml = chain.output.get('html');
   chain.output.set('html', {

@@ -1,4 +1,12 @@
-import { mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import {
+  mkdir,
+  mkdtemp,
+  readdir,
+  readFile,
+  rm,
+  writeFile,
+} from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { Script } from 'node:vm';
@@ -193,4 +201,78 @@ test('output.html options pass through and merge with integrity', async (t) => {
     config: { output: { html } },
   });
   t.deepEqual(prod.toConfig().output.html, { ...html, integrity: true });
+});
+
+test('runtime sriHashes match final dynamic chunk bytes', async (t) => {
+  t.timeout(30000);
+  const dir = await mkdtemp(join(tmpdir(), 'best-shot-sri-'));
+  const src = join(dir, 'src');
+  const outputPath = join(dir, 'dist');
+
+  try {
+    await mkdir(src, { recursive: true });
+    await writeFile(
+      join(src, 'index.html'),
+      '<!doctype html><html><head><script src="./main.js"></script></head><body></body></html>',
+    );
+    await writeFile(
+      join(src, 'main.js'),
+      'import("./a.js").then((m) => console.log(m.a));\n',
+    );
+    // The dynamic chunk also imports CSS so RealContentHashPlugin recomputes
+    // and renames assets after the runtime SRI hashes are generated.
+    await writeFile(
+      join(src, 'a.js'),
+      'import "./a.css";\nexport const a = "hello world";\n',
+    );
+    await writeFile(
+      join(src, 'a.css'),
+      '/* comment comment comment */\n.a { color: red;   padding: 10px; }\n',
+    );
+
+    const chain = await new BestShot().setup({
+      presets: ['style', 'web'],
+      mode: 'production',
+      config: {
+        context: src,
+        entry: { main: './index.html' },
+        output: { path: outputPath, clean: true },
+        cache: false,
+      },
+    });
+    const stats = await new Promise((resolve, reject) => {
+      webpack(chain.toConfig(), (error, result) =>
+        error ? reject(error) : resolve(result),
+      );
+    });
+
+    t.false(stats.hasErrors(), stats.toString());
+
+    const digest = (code) =>
+      `sha384-${createHash('sha384').update(code, 'utf8').digest('base64')}`;
+    const emitted = await readdir(outputPath, { recursive: true });
+    const files = emitted.filter((file) => file.endsWith('.js'));
+    const contents = new Map();
+    for (const file of files) {
+      contents.set(file, await readFile(join(outputPath, file), 'utf8'));
+    }
+
+    const runtime = [...contents].find(([, code]) =>
+      code.includes('sriHashes={'),
+    );
+    t.truthy(runtime);
+
+    const entries = runtime[1].matchAll(/(\d+):"(sha384-[^"]+)"/g).toArray();
+    t.true(entries.length > 0);
+
+    for (const [, chunkId, integrity] of entries) {
+      const chunk = [...contents].find(([file]) =>
+        file.includes(`${chunkId}.min.`),
+      );
+      t.truthy(chunk, `chunk ${chunkId} not found`);
+      t.is(integrity, digest(chunk[1]), `sriHashes[${chunkId}] is stale`);
+    }
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
 });

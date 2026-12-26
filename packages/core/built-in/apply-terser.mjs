@@ -1,4 +1,5 @@
 import { deepmerge as deepMerge } from 'deepmerge-ts';
+import os from 'node:os';
 
 import { targetIsNode } from '../lib/utils.mjs';
 
@@ -9,6 +10,7 @@ export function apply({
   config: {
     output: { module: useModule = false } = {},
     terser = {},
+    javascriptMinifier = 'builtin',
     mini,
   },
 }) {
@@ -57,17 +59,23 @@ export function apply({
       // Feed terser-compatible options through `minimizeOptions.javascript`
       // and let the built-in pool handle JS together with CSS/HTML/JSON.
       let javascript = terserOptions;
+      // `'plugin'` keeps the pre-0.14.4 explicit TerserPlugin path available
+      // as a transition escape hatch while projects migrate to the built-in
+      // minimizer. Mini builds always need the plugin to exclude
+      // `miniprogram_npm`, which the built-in minimizer cannot express.
+      const isTerserPluginRequired =
+        mini !== undefined || javascriptMinifier === 'plugin';
 
-      if (mini !== undefined) {
-        // Mini builds need to exclude `miniprogram_npm`, which the built-in
-        // minimizer cannot express. Register a terser plugin so preset-mini can
-        // tap it with that exclude, and disable the built-in JS minimizer to
-        // avoid minifying code twice.
+      if (isTerserPluginRequired) {
         const { default: TerserPlugin } = await import('terser-webpack-plugin');
 
         javascript = false;
         chain.optimization.minimizer('terser').use(TerserPlugin, [
-          { terserOptions },
+          {
+            extractComments: false,
+            parallel: os.cpus().length - 1,
+            terserOptions,
+          },
         ]);
       }
 
@@ -82,6 +90,12 @@ export function apply({
 export const name = displayName;
 
 export const schema = {
+  javascriptMinifier: {
+    enum: ['builtin', 'plugin'],
+    default: 'builtin',
+    description:
+      "Use webpack's built-in JS minimizer ('builtin') or register terser-webpack-plugin explicitly ('plugin')",
+  },
   terser: {
     title: 'terserOptions',
     type: 'object',

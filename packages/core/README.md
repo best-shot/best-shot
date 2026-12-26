@@ -49,6 +49,26 @@ new BestShot().setup({
 });
 ```
 
+## JavaScript minifier
+
+By default JavaScript is minified by webpack's built-in minimizer. To keep the
+legacy explicit `terser-webpack-plugin` path while migrating, set
+`javascriptMinifier` to `'plugin'`:
+
+```mjs
+new BestShot().setup({
+  mode: 'production',
+  config: {
+    javascriptMinifier: 'plugin',
+    terser: {
+      compress: {
+        drop_console: false
+      }
+    }
+  }
+});
+```
+
 ## Inspiration
 
 This project is inspired by [neutrinojs](https://neutrinojs.org/).

@@ -63,7 +63,9 @@ test('JS minimizer uses built-in path, mini keeps terser', async (t) => {
   // No manual terser minimizer; options fed to the built-in minimizer.
   t.is(webConfig.optimization.minimizer, undefined);
   t.truthy(webConfig.optimization.minimizeOptions.javascript);
-  t.true(webConfig.optimization.minimizeOptions.javascript.compress.passes === 2);
+  t.true(
+    webConfig.optimization.minimizeOptions.javascript.compress.passes === 2,
+  );
 
   const mini = await new BestShot().setup({
     presets: ['mini'],
@@ -76,6 +78,22 @@ test('JS minimizer uses built-in path, mini keeps terser', async (t) => {
       (item) => item?.constructor?.name === 'TerserPlugin',
     ),
   );
+});
+
+test('JS minimizer can opt into legacy terser plugin path', async (t) => {
+  const chain = await new BestShot().setup({
+    mode: 'production',
+    config: { javascriptMinifier: 'plugin' },
+  });
+  const config = chain.toConfig();
+  t.is(config.optimization.minimizeOptions.javascript, false);
+  const plugin = config.optimization.minimizer.find(
+    (item) => item?.constructor?.name === 'TerserPlugin',
+  );
+  t.truthy(plugin);
+  t.is(plugin.options.extractComments, false);
+  t.true(plugin.options.parallel >= 0);
+  t.is(plugin.options.minimizer.options.compress.passes, 2);
 });
 
 test('Duplicated import.meta.env flags removed', async (t) => {
@@ -128,10 +146,7 @@ test('webpack 5.80+ parser and devtool options', async (t) => {
     (plugin) => plugin?.constructor?.name === 'SourceMapDevToolPlugin',
   );
   t.truthy(sm);
-  t.deepEqual(
-    sm.options.ignoreList.map(String),
-    ['/node_modules/'],
-  );
+  t.deepEqual(sm.options.ignoreList.map(String), ['/node_modules/']);
 });
 
 test('webpack 5.80+ options keep defaults when unset', async (t) => {

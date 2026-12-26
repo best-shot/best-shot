@@ -143,7 +143,7 @@ class RuntimeIntegrityPlugin {
         mainTemplate.hooks.jsonpScript.tap(PLUGIN_NAME, (source) =>
           Template.asString([
             source,
-            `script.integrity = ${RuntimeGlobals.require}.sriHashes[chunkId];`,
+            `if (${RuntimeGlobals.require}.sriHashes[chunkId]) script.integrity = ${RuntimeGlobals.require}.sriHashes[chunkId];`,
             `script.crossOrigin = ${JSON.stringify(crossOrigin)};`,
           ]),
         );
@@ -155,7 +155,7 @@ class RuntimeIntegrityPlugin {
             ? source
             : Template.asString([
                 source,
-                `link.integrity = ${RuntimeGlobals.require}.sriHashes[chunkId];`,
+                `if (${RuntimeGlobals.require}.sriHashes[chunkId]) link.integrity = ${RuntimeGlobals.require}.sriHashes[chunkId];`,
                 `link.crossOrigin = ${JSON.stringify(crossOrigin)};`,
               ]),
         );
@@ -266,14 +266,19 @@ export async function setHtml(chain) {
     },
   });
 
-  chain.output.crossOriginLoading('anonymous');
-  // Native HTML integrity only covers static tags. The plugin adds runtime
-  // SRI hashes for chunks loaded on demand via dynamic import().
-  chain.plugin('subresource-integrity').use(RuntimeIntegrityPlugin);
-
   const currentHtml = chain.output.get('html');
+  const htmlOptions = typeof currentHtml === 'object' && currentHtml;
+  const integrity = htmlOptions?.integrity ?? true;
+
+  if (integrity !== false) {
+    chain.output.crossOriginLoading('anonymous');
+    // Native HTML integrity only covers static tags. The plugin adds runtime
+    // SRI hashes for chunks loaded on demand via dynamic import().
+    chain.plugin('subresource-integrity').use(RuntimeIntegrityPlugin);
+  }
+
   chain.output.set('html', {
-    ...(typeof currentHtml === 'object' && currentHtml),
-    integrity: true,
+    ...htmlOptions,
+    integrity,
   });
 }

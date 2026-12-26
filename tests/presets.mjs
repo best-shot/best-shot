@@ -201,6 +201,30 @@ test('output.html options pass through and merge with integrity', async (t) => {
     config: { output: { html } },
   });
   t.deepEqual(prod.toConfig().output.html, { ...html, integrity: true });
+  t.true(
+    prod
+      .toConfig()
+      .plugins.some(
+        (plugin) => plugin?.constructor?.name === 'RuntimeIntegrityPlugin',
+      ),
+  );
+
+  const disabled = await new BestShot().setup({
+    presets: ['web'],
+    mode: 'production',
+    config: { output: { html: { ...html, integrity: false } } },
+  });
+  t.deepEqual(disabled.toConfig().output.html, {
+    ...html,
+    integrity: false,
+  });
+  t.false(
+    disabled
+      .toConfig()
+      .plugins.some(
+        (plugin) => plugin?.constructor?.name === 'RuntimeIntegrityPlugin',
+      ),
+  );
 });
 
 test('runtime sriHashes match final dynamic chunk bytes', async (t) => {

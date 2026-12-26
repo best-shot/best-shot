@@ -74,7 +74,7 @@ export const config = {
 
 `title`, `meta`, `base`, `favicon`, `manifest`, `csp`, `inline` and `integrity`
 are supported; any other webpack `output.html` option is passed through as
-well. Subresource integrity is enabled automatically in production.
+well. Subresource integrity is enabled automatically in production; set `output.html.integrity` to `false` to disable it.
 
 ## Tips
 

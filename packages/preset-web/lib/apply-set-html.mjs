@@ -203,12 +203,13 @@ class RuntimeIntegrityPlugin {
         // Final guarantee: after `RealContentHashPlugin` has settled every
         // asset's name and bytes, each sriHashes entry must equal the digest of
         // that chunk's final JS. Runs before `HtmlModulesPlugin` resolves HTML
-        // integrity sentinels so the page sees these same bytes.
+        // integrity sentinels so the page sees these same bytes. User plugins
+        // register before webpack's internal taps at this stage, so avoid
+        // `before`, which would also reorder HtmlModulesPlugin's PRE_PROCESS.
         compilation.hooks.processAssets.tapPromise(
           {
             name: PLUGIN_NAME,
             stage: Compilation.PROCESS_ASSETS_STAGE_OPTIMIZE_HASH + 1,
-            before: 'HtmlModulesPlugin',
           },
           async (assets) => {
             for (const { id, file } of getChunkAssets(compilation, assets)) {

@@ -264,6 +264,8 @@ test('runtime sriHashes match final dynamic chunk bytes', async (t) => {
         cache: false,
       },
     });
+    // SourceMapDevToolPlugin must not conflict with minified CSS source maps.
+    chain.devtool('hidden-source-map');
     const stats = await new Promise((resolve, reject) => {
       webpack(chain.toConfig(), (error, result) =>
         error ? reject(error) : resolve(result),

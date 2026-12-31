@@ -54,7 +54,7 @@
     "syncpack": "^15.6.0",
     "typescript": "~6.0.3",
     "webpack": "catalog:",
-    "webpack-cli": "^7.3.4"
+    "webpack-cli": "^8.0.0"
   },
   "peerDependencies": {
     "@best-shot/analyzer": "workspace:^",

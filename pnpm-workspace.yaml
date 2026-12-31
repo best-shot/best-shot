@@ -45,6 +45,7 @@ minimumReleaseAgeExclude:
   - postcss-loader
   - ava
   - '@napi-rs/image'
+  - webpack-cli
 
 overrides:
   '@into-mini/sfc-template-traverse': ^0.1.2

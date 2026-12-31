@@ -39,10 +39,12 @@ minimumReleaseAgeExclude:
   - minimizer-webpack-plugin
   - watchpack
   - webpack-dev-server
+  - webpack-dev-middleware
   - postcss-preset-evergreen
   - babel-preset-evergreen
   - postcss-loader
   - ava
+  - '@napi-rs/image'
 
 overrides:
   '@into-mini/sfc-template-traverse': ^0.1.2

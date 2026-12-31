@@ -365,10 +365,10 @@ importers:
         version: 6.0.3
       webpack:
         specifier: 'catalog:'
-        version: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+        version: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
       webpack-cli:
         specifier: ^7.3.4
-        version: 7.3.4(js-yaml@5.5.0)(json5@2.2.3)(supports-color@5.5.0)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+        version: 7.3.4(js-yaml@5.5.0)(json5@2.2.3)(supports-color@5.5.0)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.5.0)(webpack@5.114.5)
 
   packages/analyzer:
     dependencies:
@@ -401,10 +401,10 @@ importers:
         version: 0.13.0
       webpack:
         specifier: 'catalog:'
-        version: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+        version: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
       webpackbar:
         specifier: ^7.0.0
-        version: 7.0.0(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+        version: 7.0.0(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
 
   packages/config:
     dependencies:
@@ -461,10 +461,10 @@ importers:
         version: 0.2.0
       terser-webpack-plugin:
         specifier: ^5.6.1
-        version: 5.6.1(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+        version: 5.6.1(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       webpack:
         specifier: 'catalog:'
-        version: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+        version: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
       yaml-loader:
         specifier: ^0.9.0
         version: 0.9.0
@@ -490,11 +490,11 @@ importers:
         specifier: ^2.14.2
         version: 2.14.2
       webpack-dev-server:
-        specifier: ~6.4.1
-        version: 6.4.1(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack@5.114.5)
+        specifier: ~6.5.0
+        version: 6.5.0(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack@5.114.5)
       webpack-dev-server-waitpage:
         specifier: ^3.0.0
-        version: 3.0.0(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+        version: 3.0.0(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
 
   packages/env:
     dependencies:
@@ -548,8 +548,8 @@ importers:
         specifier: workspace:^
         version: link:../core
       '@napi-rs/image':
-        specifier: ^1.16.1
-        version: 1.16.1
+        specifier: ^1.17.1
+        version: 1.17.1
       '@sindresorhus/transliterate':
         specifier: ^3.1.0
         version: 3.1.0
@@ -561,7 +561,7 @@ importers:
         version: 0.1.0
       minimizer-webpack-plugin:
         specifier: ^5.16.3
-        version: 5.16.3(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+        version: 5.16.3(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
 
   packages/preset-babel:
     dependencies:
@@ -576,7 +576,7 @@ importers:
         version: link:../core
       babel-loader:
         specifier: ^10.1.1
-        version: 10.1.1(@babel/core@8.1.9)(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+        version: 10.1.1(@babel/core@8.1.9)(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       babel-preset-evergreen:
         specifier: ^0.12.1
         version: 0.12.1(@babel/core@8.1.9)
@@ -612,13 +612,13 @@ importers:
         version: link:../preset-style
       '@into-mini/auto-entries-plugin':
         specifier: ^0.2.1
-        version: 0.2.1(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e))(@vue-mini/pinia@1.0.0(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e)))(@vue/compiler-core@3.5.48)(js-yaml@4.3.2)(supports-color@8.1.1)(vue-router@4.6.4(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+        version: 0.2.1(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e))(@vue-mini/pinia@1.0.0(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e)))(@vue/compiler-core@3.5.48)(js-yaml@4.3.2)(supports-color@8.1.1)(vue-router@4.6.4(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       '@into-mini/sfc-split-loader':
         specifier: ^0.3.3
         version: 0.3.3(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e))(@vue-mini/pinia@1.0.0(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e)))(@vue/compiler-core@3.5.48)(supports-color@8.1.1)(vue-router@4.6.4(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))
       '@into-mini/sfc-split-plugin':
         specifier: ^0.6.7
-        version: 0.6.7(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e))(@vue-mini/pinia@1.0.0(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e)))(@vue/compiler-core@3.5.48)(js-yaml@4.3.2)(supports-color@8.1.1)(vue-router@4.6.4(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+        version: 0.6.7(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e))(@vue-mini/pinia@1.0.0(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e)))(@vue/compiler-core@3.5.48)(js-yaml@4.3.2)(supports-color@8.1.1)(vue-router@4.6.4(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       '@into-mini/wxml-loader':
         specifier: ^0.0.0
         version: 0.0.0
@@ -651,7 +651,7 @@ importers:
         version: link:../preset-babel
       '@pmmmwh/react-refresh-webpack-plugin':
         specifier: catalog:react
-        version: 0.6.3(js-yaml@4.3.2)(react-refresh@0.19.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+        version: 0.6.3(js-yaml@4.3.2)(react-refresh@0.19.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       babel-plugin-react-compiler:
         specifier: ^1.0.0
         version: 1.0.0
@@ -681,13 +681,13 @@ importers:
         version: 4.9.1(supports-color@8.1.1)
       less-loader:
         specifier: ^13.1.3
-        version: 13.1.3(js-yaml@4.3.2)(less@4.9.1(supports-color@8.1.1))(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+        version: 13.1.3(js-yaml@4.3.2)(less@4.9.1(supports-color@8.1.1))(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       postcss:
         specifier: ^8.5.35
         version: 8.5.35
       postcss-loader:
         specifier: ^8.2.2
-        version: 8.2.2(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(typescript@6.0.3)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+        version: 8.2.2(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(typescript@6.0.3)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       postcss-preset-evergreen:
         specifier: ^0.8.5
         version: 0.8.5(postcss@8.5.35)
@@ -699,7 +699,7 @@ importers:
         version: 2.3.0
       sass-loader:
         specifier: ^17.2.0
-        version: 17.2.0(js-yaml@4.3.2)(sass-embedded@2.3.0)(sass@2.3.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+        version: 17.2.0(js-yaml@4.3.2)(sass-embedded@2.3.0)(sass@2.3.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       settingz:
         specifier: 'catalog:'
         version: 0.2.0
@@ -714,7 +714,7 @@ importers:
         version: link:../preset-style
       '@best-shot/vue-loader':
         specifier: 17.4.10
-        version: 17.4.10(@vue/compiler-sfc@3.5.46)(js-yaml@4.3.2)(supports-color@5.5.0)(vue@3.5.48(typescript@6.0.3))(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+        version: 17.4.10(@vue/compiler-sfc@3.5.46)(js-yaml@4.3.2)(supports-color@5.5.0)(vue@3.5.48(typescript@6.0.3))(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       '@vue/compiler-sfc':
         specifier: ~3.5.46
         version: 3.5.46
@@ -738,7 +738,7 @@ importers:
         version: 1.0.0
       webpack:
         specifier: 'catalog:'
-        version: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+        version: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
 
   packages/validator:
     dependencies:
@@ -768,7 +768,7 @@ importers:
     dependencies:
       webpack:
         specifier: 'catalog:'
-        version: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+        version: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
 
 packages:
 
@@ -1596,14 +1596,14 @@ packages:
     resolution: {integrity: sha512-Xc3VhU02wqZ1HvHRJUwL09HkZSTvidqY5Ya0NXBSYOxAp+Ln9dcJr9fySI+CkONzP3PekQo9WdzCv0PGER/mOA==}
     engines: {node: '>=14.17.0'}
 
-  '@emnapi/core@2.0.0-beta.5':
-    resolution: {integrity: sha512-j/U3gt61ObgCsoGDK9A6BhfgSjQJXXliyUrwha3IS79Sx3RmH4f2vUR88L/YlPc9GoIr8CAL3hZUFEHCaNrt4w==}
+  '@emnapi/core@2.0.0-rc.2':
+    resolution: {integrity: sha512-m0Ll8UgdJRntJQAYnNBpAkEHBn/0f545xXlexSeC2FWsbkj54PRpT05McdnbAjVkhDj1UNdh+IlxGc3eIQJSkg==}
 
-  '@emnapi/runtime@2.0.0-beta.5':
-    resolution: {integrity: sha512-XqbnvERLB4xoVhldgwBW/PE6e0xJ0Kao4ZyauYBl11hTli0oefMnM+pb4nlo0XaEbSyMVcFhYDynTDunQVobnQ==}
+  '@emnapi/runtime@2.0.0-rc.2':
+    resolution: {integrity: sha512-p0atVHsdAigU5oPKLg3kZ1usjbzcsB8U1SoGihemUNC/nRGlDRrpYXXNr/qMjvOovmtUJmLbQmrr2J701AR6Pw==}
 
-  '@emnapi/wasi-threads@2.3.0':
-    resolution: {integrity: sha512-fROxOJj+d7zgWn3oX53EV7ivZoHXQh6JxmtKKp5WmbiymusFC9aZSEujS1LjHHgxxCwxLhGn2Mtb+KknBq1ICw==}
+  '@emnapi/wasi-threads@2.3.1':
+    resolution: {integrity: sha512-Id9go1noq7noT7ry051p7iHCyh7aEdLMevCIg5nHzPwdTeUzTczgohU0kvwhAoyNy2B6UPoS3ra2Xyx6wiJITw==}
 
   '@eslint-community/eslint-plugin-eslint-comments@4.8.1':
     resolution: {integrity: sha512-vafrdi15JHBFh1qWOAucyJwlEEuhdoMof28jOdKdgnwZ7bXwd6v4wzHYSmAVLwnx0yc7bqAtfJ0EZQV1WAzV/Q==}
@@ -1890,97 +1890,97 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  '@napi-rs/image-android-arm64@1.16.1':
-    resolution: {integrity: sha512-KVZaofe1OrfpudxMFkclWfPThu+8bj7cp+4ZCzKZkelzqmQxwZTOBbxc1g6qx5ndj8vwb4kPbBpGRaU2om+rDQ==}
+  '@napi-rs/image-android-arm64@1.17.1':
+    resolution: {integrity: sha512-Q5wrMxbh0s1f8HmHD8pcEjYjCwvCHENtaLdQto/0UEp0bFeHyTMoEWES7y4eBaDj1h9zzappX3xgGG87SH8qvg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [android]
 
-  '@napi-rs/image-darwin-arm64@1.16.1':
-    resolution: {integrity: sha512-ScJaWVCROClt8j1qHqjSgFWiQKH0O06MPi0B5VOKMK3V59kbn15ptBb/DUz3BjlsAlhnIMfSiQct0MkEUDnApg==}
+  '@napi-rs/image-darwin-arm64@1.17.1':
+    resolution: {integrity: sha512-JVQeHsH9yg4QXTlcRoKEjx5shNYQf3RqI7bYBm7QJqkJSWK7uQHh5iKUAVDaTBb5JR1IEO3xZO35/xTAkn5OQw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@napi-rs/image-darwin-x64@1.16.1':
-    resolution: {integrity: sha512-+1IdJQu55uTK08RiPt71Q9Bggh0mTfrkReFT494L1pq09G4R8DL3oLevyy6Z5spBfoQP0WQmA8u3B5f/3mt9rw==}
+  '@napi-rs/image-darwin-x64@1.17.1':
+    resolution: {integrity: sha512-Km36xnprqQueZlwQDHHN2y73zwzHsVfrjATfbLAlVRrUBxCrdfDOzK+2irvnEaWZ/KPUBYeV8oPkUakP33FOKQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@napi-rs/image-freebsd-x64@1.16.1':
-    resolution: {integrity: sha512-wdFarSjbJ6oL/wXZhc0CnQg8sI/Cod+bQZMv2t6pDTkObKHpfu0Ww9J3/ECN8+vrUBOOJGzL6VdMbSM+B+ALkQ==}
+  '@napi-rs/image-freebsd-x64@1.17.1':
+    resolution: {integrity: sha512-EcAzuYNlBsv7DCq9fnFkU/HX/qxd5hDuMbcUtJ1Fh6k/bTwShPSpgqQafAdPm9i2qBT/7w4iHz0kqMuB8HvWlw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [freebsd]
 
-  '@napi-rs/image-linux-arm-gnueabihf@1.16.1':
-    resolution: {integrity: sha512-nF087SC7EWikoAfiqXNAJYkd6+QvqNgwjVoeTBchf0CFWaA+J26fNN6MC7DDYOtpGAScLq64J/WXA/hw/Yrf1Q==}
+  '@napi-rs/image-linux-arm-gnueabihf@1.17.1':
+    resolution: {integrity: sha512-ay+k5f5r7j6WU43yJPnBf1iAHho2bFe8fzPXTOEplRLtSpv5OutnRN3QWvpzD1Nx6m+gZxcBSPghAR9JgojuvA==}
     engines: {node: '>= 10'}
     cpu: [arm]
     os: [linux]
 
-  '@napi-rs/image-linux-arm64-gnu@1.16.1':
-    resolution: {integrity: sha512-87KDgpP/HtxK6pq3LZtiprCdWXEylu7HAUJnRPRmbRIJt8JbNySi77xmJmNIGAQ/YHOH81Z28gL16paKzTRtrA==}
+  '@napi-rs/image-linux-arm64-gnu@1.17.1':
+    resolution: {integrity: sha512-+L3RayV3yVr1nFUrhRosmsrHvHC1e7tlILJ3glas1gh5t57uFPNTfKtTkaZgTUZ0z3t0gU0IBVIP6wcX/yTXSQ==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@napi-rs/image-linux-arm64-musl@1.16.1':
-    resolution: {integrity: sha512-/H3WTkO5I6pXxzPPSdODPrZviTZ57xlmzxM4jSYdmDb4ZvOjLGhIJg6G9HDyTE9txxtY0rGs5ELY2yxAVvheEg==}
+  '@napi-rs/image-linux-arm64-musl@1.17.1':
+    resolution: {integrity: sha512-8IJl4uW/+zdFB1RsUblg2N59HjFJmdY3W0LDhZ+lUYInjlk8oH3fxenIkLLXZXkrnUdKIJZkz3BxhYemZT5jGA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@napi-rs/image-linux-x64-gnu@1.16.1':
-    resolution: {integrity: sha512-RVauaD33j6IkyvVczbLoRksM/3HJW/vY2OI0T9mYj2IZnZkqLHFFDpUB+e9vzNTzcochpGrAQsvZBiTNvdWxYw==}
+  '@napi-rs/image-linux-x64-gnu@1.17.1':
+    resolution: {integrity: sha512-ojEb+dmdcXVsZWKBcuaDbR0/JcRAqZfZf6Bele/W6tXkO3PH7KF6syJUMXyA2PBz/mLnKoWQySFiUODgg4nqtA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@napi-rs/image-linux-x64-musl@1.16.1':
-    resolution: {integrity: sha512-xRRCS/pbDTOxiUxm4kLnQxcrRf6QYYPgFu2ocw5aMLcJsc/xhew7kSCxByazUqPcOVlV3Gc/kAsuZvrR45tI6A==}
+  '@napi-rs/image-linux-x64-musl@1.17.1':
+    resolution: {integrity: sha512-hEvZvu4X5CBt9qNvHBvl64n36feRHaGd/8oxZ3+LXjqDR//rABkcE+ZXJKIbIHCW5rRpmOqiCmm16NhXZ3YiMQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@napi-rs/image-wasm32-wasi@1.16.1':
-    resolution: {integrity: sha512-WHV3Dqr0vhryMdKxKfQhrHTIc+eyF1IWNgrpohqfAu70FFnWTACHNQXkvWcW/KzrOE246P9nLEi2wSruRH53Hw==}
+  '@napi-rs/image-wasm32-wasi@1.17.1':
+    resolution: {integrity: sha512-RFrPYBsFzgIecYdrn2pNxpDnzTR0Ko67WFbTWxf7k+FfxQOGbOhM1KHwrJSo2Int56Uft9ao3PwScnnClqU6OA==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
     cpu: [wasm32]
 
-  '@napi-rs/image-win32-arm64-msvc@1.16.1':
-    resolution: {integrity: sha512-3NiOaXlmXSu2y+u7wCojInTJzXgQTm+kLhNszD/oPGxY52+9S84qBTVo5VrfSDdHjP9NNskiheEiKvAAk1v1+w==}
+  '@napi-rs/image-win32-arm64-msvc@1.17.1':
+    resolution: {integrity: sha512-2t33fOtMHYyGPwH0jL61XvuUzeI68NH1uicozdtzuu8je7Ue/c3OIytv7ycPt82N4yLdrdYV7Ud2VZJev2yjHw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@napi-rs/image-win32-ia32-msvc@1.16.1':
-    resolution: {integrity: sha512-i89PN8m4TPkkGcITDas2yfQai0QOWybU679E7ShF1DidYIHJEwT0ql/cd9XszyHVdEBqpxunYecIdh2Jr1wMbg==}
+  '@napi-rs/image-win32-ia32-msvc@1.17.1':
+    resolution: {integrity: sha512-8bQGCVBurgKANlSINIEo4lM0hfQB6IBbLcuTWxoC/SS4TQLR6uBxdBaW7DnS8PUgtj8VQLEnlA8iFsQERGrCPw==}
     engines: {node: '>= 10'}
     cpu: [ia32]
     os: [win32]
 
-  '@napi-rs/image-win32-x64-msvc@1.16.1':
-    resolution: {integrity: sha512-eNJ8FfJ+KRr476iT2sjbA5pRnukGBESe+Ze+Kokz+70azLEqNmvm1P5ZLwEmi0joXjhtYqBt+oMJDf87NSQqFQ==}
+  '@napi-rs/image-win32-x64-msvc@1.17.1':
+    resolution: {integrity: sha512-GtXwHCBXrW39CdCl7Yf24A0QeAqppwKe8N4Q7ZVMt/tdHwyZWJXow/+f6OVMxvWgkiCCEY9LwiF6Gq1d6gaOLA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
 
-  '@napi-rs/image@1.16.1':
-    resolution: {integrity: sha512-wByPIrz/IeenMP4WKZhw51CM1kBaFg4mKmDSuParaELXa1GjKqZ6WbN1JBH6yso0Qw0HRgCL1PYP1uLduF2xqA==}
+  '@napi-rs/image@1.17.1':
+    resolution: {integrity: sha512-RwaUaEh5ZiiJrvi67EvaeW2/BGzRrPhoDkDkR2C1KyX2A1uDCHebUBRBr3h88sP5e6+5qj77JC7TwZN8L7GFLw==}
     engines: {node: '>= 10'}
 
-  '@napi-rs/wasm-runtime@1.3.0':
-    resolution: {integrity: sha512-S3gO1nTb64lybyfaHQ4MCRqCvNK34ikSCjkd56vZfSYbOpAHJ+C8Word1j98tZ2J0U8Ao8tG/d4uhSusnNbjNA==}
+  '@napi-rs/wasm-runtime@1.3.1':
+    resolution: {integrity: sha512-HwDMQm8QfcE7bkg1ufyYB6N+cQ6weleHcU7WDwqviUmO5NLdxQCVd+TSXuLuor5moiGiH74mYsJUNhyI21wjzQ==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
     peerDependencies:
-      '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
-      '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
+      '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6 || 2.0.0-rc.1
+      '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6 || 2.0.0-rc.1
 
   '@nice-move/all-in-web@0.10.3':
     resolution: {integrity: sha512-Q2iG598S0PGvFNrQ1+CaW/plZfKHqCgJQU3L6d30NPzfMBvZXqUUPN022K0KdlpRssB4MCrUpJWTqFT51kMzZA==}
@@ -2326,8 +2326,8 @@ packages:
     peerDependencies:
       stylelint: ^18.1.0
 
-  '@tybys/wasm-util@0.10.5':
-    resolution: {integrity: sha512-dOGOPxlaNV+G046mZzN+9C0dAcQZeSKcXiVaM0TYy/LM4ttTmgSBDxYfovcYI8Em3+eAbiAYpvWLOv8+ZVRJKA==}
+  '@tybys/wasm-util@0.11.3':
+    resolution: {integrity: sha512-XH2aTATkLWMdOSvCl33Ntplqo75WQThGtsY1Qo7Fw7tMVh4HimC06fVYlZnErRZbBUNvmK5caxo3CZJxyHTsiQ==}
 
   '@types/body-parser@2.2.0':
     resolution: {integrity: sha512-2xqOfKcCjEVvPzOqRa3Db4+CzY45+urO0ib+EvtV5G8z2SRhjVsEI8C6fXZjd0gLEszk27Z3UTpSgTI5Nh5QTg==}
@@ -6280,8 +6280,8 @@ packages:
       webpack-dev-server:
         optional: true
 
-  webpack-dev-middleware@8.9.1:
-    resolution: {integrity: sha512-mhgm35HT7g1KVFMS4pIRPU3Qm83/CwPmGyetCGoJYH1FtpfAV186No2vFo3u+Tg028KNvM85yGal1cKVvIo16w==}
+  webpack-dev-middleware@8.10.0:
+    resolution: {integrity: sha512-1/C/Cm4dxnNTlAqCJCgihU+H+KJyui8fUD9B/iyfFN0/A4T8lroq1xkPiTXcgC6S3ouySqXMdkJOkadsMcL4/A==}
     engines: {node: '>= 20.9.0'}
     peerDependencies:
       webpack: ^5.101.0
@@ -6294,8 +6294,8 @@ packages:
     peerDependencies:
       webpack: ^4 || ^5
 
-  webpack-dev-server@6.4.1:
-    resolution: {integrity: sha512-cycVsA9I8ngkyA53HP3kM9oHnOP6XCxkiiNHNI59IMqfrHjM8Y6FC+8n74fXAeC4uErs5+aZetho7Ii+6MBYvQ==}
+  webpack-dev-server@6.5.0:
+    resolution: {integrity: sha512-+2saogHLuknGfh/amXhMDKJi0gaefYQInpzX0QxDa3+4MwjstI6dHsUSdHY2tEwkp17q8Hq900fNyQV6k5zthQ==}
     engines: {node: '>= 22.15.0'}
     hasBin: true
     peerDependencies:
@@ -7216,11 +7216,11 @@ snapshots:
       '@babel/helper-string-parser': 8.1.8
       '@babel/helper-validator-identifier': 8.1.8
 
-  '@best-shot/vue-loader@17.4.10(@vue/compiler-sfc@3.5.46)(js-yaml@4.3.2)(supports-color@5.5.0)(vue@3.5.48(typescript@6.0.3))(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)':
+  '@best-shot/vue-loader@17.4.10(@vue/compiler-sfc@3.5.46)(js-yaml@4.3.2)(supports-color@5.5.0)(vue@3.5.48(typescript@6.0.3))(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)':
     dependencies:
       chalk: 4.1.2
       watchpack: 2.6.3
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.46
       vue: 3.5.48(typescript@6.0.3)
@@ -7353,20 +7353,15 @@ snapshots:
 
   '@discoveryjs/json-ext@1.1.0': {}
 
-  '@emnapi/core@2.0.0-beta.5':
+  '@emnapi/core@2.0.0-rc.2':
     dependencies:
-      '@emnapi/wasi-threads': 2.3.0
-      tslib: 2.9.1
+      '@emnapi/wasi-threads': 2.3.1
     optional: true
 
-  '@emnapi/runtime@2.0.0-beta.5':
-    dependencies:
-      tslib: 2.9.1
+  '@emnapi/runtime@2.0.0-rc.2':
     optional: true
 
-  '@emnapi/wasi-threads@2.3.0':
-    dependencies:
-      tslib: 2.9.1
+  '@emnapi/wasi-threads@2.3.1':
     optional: true
 
   '@eslint-community/eslint-plugin-eslint-comments@4.8.1(eslint@10.17.0(jiti@2.7.0)(supports-color@5.5.0))':
@@ -7460,11 +7455,11 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
-  '@into-mini/auto-entries-plugin@0.2.1(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e))(@vue-mini/pinia@1.0.0(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e)))(@vue/compiler-core@3.5.48)(js-yaml@4.3.2)(supports-color@8.1.1)(vue-router@4.6.4(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)':
+  '@into-mini/auto-entries-plugin@0.2.1(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e))(@vue-mini/pinia@1.0.0(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e)))(@vue/compiler-core@3.5.48)(js-yaml@4.3.2)(supports-color@8.1.1)(vue-router@4.6.4(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)':
     dependencies:
       '@into-mini/sfc-transformer': 0.6.9(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e))(@vue-mini/pinia@1.0.0(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e)))(@vue/compiler-core@3.5.48)(supports-color@8.1.1)(vue-router@4.6.4(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))
       slash: 5.1.0
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
       yaml: 2.9.1
       yaml-patch-loader: 0.1.0
     transitivePeerDependencies:
@@ -7493,13 +7488,13 @@ snapshots:
       - vue
       - vue-router
 
-  '@into-mini/sfc-split-plugin@0.6.7(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e))(@vue-mini/pinia@1.0.0(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e)))(@vue/compiler-core@3.5.48)(js-yaml@4.3.2)(supports-color@8.1.1)(vue-router@4.6.4(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)':
+  '@into-mini/sfc-split-plugin@0.6.7(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e))(@vue-mini/pinia@1.0.0(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e)))(@vue/compiler-core@3.5.48)(js-yaml@4.3.2)(supports-color@8.1.1)(vue-router@4.6.4(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)':
     dependencies:
       '@into-mini/clsx': 0.1.1
       '@into-mini/sfc-transformer': 0.6.9(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e))(@vue-mini/pinia@1.0.0(@vue-mini/core@1.2.16(patch_hash=032a24f74df5059a43e54a1272ff942942072321af0a81ce209b758253ef987e)))(@vue/compiler-core@3.5.48)(supports-color@8.1.1)(vue-router@4.6.4(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))
       slash: 5.1.0
       sort-keys: 6.0.1
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
       yaml: 2.9.1
     transitivePeerDependencies:
       - '@vue-mini/core'
@@ -7732,70 +7727,70 @@ snapshots:
       - encoding
       - supports-color
 
-  '@napi-rs/image-android-arm64@1.16.1':
+  '@napi-rs/image-android-arm64@1.17.1':
     optional: true
 
-  '@napi-rs/image-darwin-arm64@1.16.1':
+  '@napi-rs/image-darwin-arm64@1.17.1':
     optional: true
 
-  '@napi-rs/image-darwin-x64@1.16.1':
+  '@napi-rs/image-darwin-x64@1.17.1':
     optional: true
 
-  '@napi-rs/image-freebsd-x64@1.16.1':
+  '@napi-rs/image-freebsd-x64@1.17.1':
     optional: true
 
-  '@napi-rs/image-linux-arm-gnueabihf@1.16.1':
+  '@napi-rs/image-linux-arm-gnueabihf@1.17.1':
     optional: true
 
-  '@napi-rs/image-linux-arm64-gnu@1.16.1':
+  '@napi-rs/image-linux-arm64-gnu@1.17.1':
     optional: true
 
-  '@napi-rs/image-linux-arm64-musl@1.16.1':
+  '@napi-rs/image-linux-arm64-musl@1.17.1':
     optional: true
 
-  '@napi-rs/image-linux-x64-gnu@1.16.1':
+  '@napi-rs/image-linux-x64-gnu@1.17.1':
     optional: true
 
-  '@napi-rs/image-linux-x64-musl@1.16.1':
+  '@napi-rs/image-linux-x64-musl@1.17.1':
     optional: true
 
-  '@napi-rs/image-wasm32-wasi@1.16.1':
+  '@napi-rs/image-wasm32-wasi@1.17.1':
     dependencies:
-      '@emnapi/core': 2.0.0-beta.5
-      '@emnapi/runtime': 2.0.0-beta.5
-      '@napi-rs/wasm-runtime': 1.3.0(@emnapi/core@2.0.0-beta.5)(@emnapi/runtime@2.0.0-beta.5)
+      '@emnapi/core': 2.0.0-rc.2
+      '@emnapi/runtime': 2.0.0-rc.2
+      '@napi-rs/wasm-runtime': 1.3.1(@emnapi/core@2.0.0-rc.2)(@emnapi/runtime@2.0.0-rc.2)
     optional: true
 
-  '@napi-rs/image-win32-arm64-msvc@1.16.1':
+  '@napi-rs/image-win32-arm64-msvc@1.17.1':
     optional: true
 
-  '@napi-rs/image-win32-ia32-msvc@1.16.1':
+  '@napi-rs/image-win32-ia32-msvc@1.17.1':
     optional: true
 
-  '@napi-rs/image-win32-x64-msvc@1.16.1':
+  '@napi-rs/image-win32-x64-msvc@1.17.1':
     optional: true
 
-  '@napi-rs/image@1.16.1':
+  '@napi-rs/image@1.17.1':
     optionalDependencies:
-      '@napi-rs/image-android-arm64': 1.16.1
-      '@napi-rs/image-darwin-arm64': 1.16.1
-      '@napi-rs/image-darwin-x64': 1.16.1
-      '@napi-rs/image-freebsd-x64': 1.16.1
-      '@napi-rs/image-linux-arm-gnueabihf': 1.16.1
-      '@napi-rs/image-linux-arm64-gnu': 1.16.1
-      '@napi-rs/image-linux-arm64-musl': 1.16.1
-      '@napi-rs/image-linux-x64-gnu': 1.16.1
-      '@napi-rs/image-linux-x64-musl': 1.16.1
-      '@napi-rs/image-wasm32-wasi': 1.16.1
-      '@napi-rs/image-win32-arm64-msvc': 1.16.1
-      '@napi-rs/image-win32-ia32-msvc': 1.16.1
-      '@napi-rs/image-win32-x64-msvc': 1.16.1
+      '@napi-rs/image-android-arm64': 1.17.1
+      '@napi-rs/image-darwin-arm64': 1.17.1
+      '@napi-rs/image-darwin-x64': 1.17.1
+      '@napi-rs/image-freebsd-x64': 1.17.1
+      '@napi-rs/image-linux-arm-gnueabihf': 1.17.1
+      '@napi-rs/image-linux-arm64-gnu': 1.17.1
+      '@napi-rs/image-linux-arm64-musl': 1.17.1
+      '@napi-rs/image-linux-x64-gnu': 1.17.1
+      '@napi-rs/image-linux-x64-musl': 1.17.1
+      '@napi-rs/image-wasm32-wasi': 1.17.1
+      '@napi-rs/image-win32-arm64-msvc': 1.17.1
+      '@napi-rs/image-win32-ia32-msvc': 1.17.1
+      '@napi-rs/image-win32-x64-msvc': 1.17.1
 
-  '@napi-rs/wasm-runtime@1.3.0(@emnapi/core@2.0.0-beta.5)(@emnapi/runtime@2.0.0-beta.5)':
+  '@napi-rs/wasm-runtime@1.3.1(@emnapi/core@2.0.0-rc.2)(@emnapi/runtime@2.0.0-rc.2)':
     dependencies:
-      '@emnapi/core': 2.0.0-beta.5
-      '@emnapi/runtime': 2.0.0-beta.5
-      '@tybys/wasm-util': 0.10.5
+      '@emnapi/core': 2.0.0-rc.2
+      '@emnapi/runtime': 2.0.0-rc.2
+      '@tybys/wasm-util': 0.11.3
     optional: true
 
   '@nice-move/all-in-web@0.10.3(@babel/core@8.1.9)(@typescript-eslint/utils@8.74.0(eslint@10.17.0(jiti@2.7.0)(supports-color@5.5.0))(supports-color@5.5.0)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10(supports-color@5.5.0))(eslint-plugin-import@2.32.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0)(supports-color@5.5.0))(supports-color@5.5.0)(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@5.5.0))(supports-color@5.5.0))(eslint@10.17.0(jiti@2.7.0)(supports-color@5.5.0))(garou@0.10.1(eslint-import-resolver-node@0.3.10(supports-color@5.5.0))(eslint@10.17.0(jiti@2.7.0)(supports-color@5.5.0))(stylelint@18.3.0)(supports-color@5.5.0)(typescript@6.0.3))(postcss@8.5.35)(prettier@3.10.3)(stylelint@18.3.0)(supports-color@5.5.0)(typescript@6.0.3)':
@@ -7980,18 +7975,18 @@ snapshots:
       '@parcel/watcher-win32-x64': 2.6.0
     optional: true
 
-  '@pmmmwh/react-refresh-webpack-plugin@0.6.3(js-yaml@4.3.2)(react-refresh@0.19.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)':
+  '@pmmmwh/react-refresh-webpack-plugin@0.6.3(js-yaml@4.3.2)(react-refresh@0.19.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)':
     dependencies:
       anser: 2.3.5
       core-js-pure: 3.52.0
       error-stack-parser: 2.1.4
       html-entities: 2.6.0
       react-refresh: 0.19.0
-      schema-utils: 4.8.3(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      schema-utils: 4.8.3(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       source-map: 0.7.6
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     optionalDependencies:
-      webpack-dev-server: 6.4.1(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack@5.114.5)
+      webpack-dev-server: 6.5.0(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack@5.114.5)
     transitivePeerDependencies:
       - js-yaml
       - supports-color
@@ -8093,9 +8088,7 @@ snapshots:
       style-search: 0.1.0
       stylelint: 18.3.0
 
-  '@tybys/wasm-util@0.10.5':
-    dependencies:
-      tslib: 2.9.1
+  '@tybys/wasm-util@0.11.3':
     optional: true
 
   '@types/body-parser@2.2.0':
@@ -8850,12 +8843,12 @@ snapshots:
     dependencies:
       possible-typed-array-names: 1.1.0
 
-  babel-loader@10.1.1(@babel/core@8.1.9)(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  babel-loader@10.1.1(@babel/core@8.1.9)(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@babel/core': 8.1.9
       find-up: 5.0.0
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     transitivePeerDependencies:
       - js-yaml
       - supports-color
@@ -8933,7 +8926,7 @@ snapshots:
 
   bonjour-service@1.4.4:
     dependencies:
-      fast-deep-equal: 3.1.3
+      fast-deep-equal: 3.1.5
       multicast-dns: 7.2.5
 
   boolbase@1.0.0: {}
@@ -10483,12 +10476,12 @@ snapshots:
       picocolors: 1.1.1
       shell-quote: 1.12.0
 
-  less-loader@13.1.3(js-yaml@4.3.2)(less@4.9.1(supports-color@8.1.1))(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  less-loader@13.1.3(js-yaml@4.3.2)(less@4.9.1(supports-color@8.1.1))(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@types/less': 3.0.8
       less: 4.9.1(supports-color@8.1.1)
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     transitivePeerDependencies:
       - js-yaml
       - supports-color
@@ -10974,14 +10967,14 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.16.3(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  minimizer-webpack-plugin@5.16.3(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.7(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      schema-utils: 4.8.7(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       terser: 5.51.4
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     optionalDependencies:
-      '@napi-rs/image': 1.16.1
+      '@napi-rs/image': 1.17.1
       postcss: 8.5.35
     transitivePeerDependencies:
       - js-yaml
@@ -10989,14 +10982,14 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  minimizer-webpack-plugin@5.16.3(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  minimizer-webpack-plugin@5.16.3(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.7(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      schema-utils: 4.8.7(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       terser: 5.51.4
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     optionalDependencies:
-      '@napi-rs/image': 1.16.1
+      '@napi-rs/image': 1.17.1
       postcss: 8.5.35
     transitivePeerDependencies:
       - js-yaml
@@ -11004,14 +10997,14 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  minimizer-webpack-plugin@5.16.3(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  minimizer-webpack-plugin@5.16.3(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.7(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      schema-utils: 4.8.7(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       terser: 5.51.4
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     optionalDependencies:
-      '@napi-rs/image': 1.16.1
+      '@napi-rs/image': 1.17.1
       postcss: 8.5.35
     transitivePeerDependencies:
       - js-yaml
@@ -11019,14 +11012,14 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  minimizer-webpack-plugin@5.16.3(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  minimizer-webpack-plugin@5.16.3(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.7(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      schema-utils: 4.8.7(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       terser: 5.51.4
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     optionalDependencies:
-      '@napi-rs/image': 1.16.1
+      '@napi-rs/image': 1.17.1
       postcss: 8.5.35
     transitivePeerDependencies:
       - js-yaml
@@ -11323,14 +11316,14 @@ snapshots:
     dependencies:
       postcss: 8.5.35
 
-  postcss-loader@8.2.2(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(typescript@6.0.3)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  postcss-loader@8.2.2(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(typescript@6.0.3)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       cosmiconfig: 9.0.2(typescript@6.0.3)
       jiti: 2.7.0
       postcss: 8.5.35
       semver: 7.8.5
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     transitivePeerDependencies:
       - js-yaml
       - supports-color
@@ -11818,11 +11811,11 @@ snapshots:
       sass-embedded-win32-arm64: 2.3.0
       sass-embedded-win32-x64: 2.3.0
 
-  sass-loader@17.2.0(js-yaml@4.3.2)(sass-embedded@2.3.0)(sass@2.3.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  sass-loader@17.2.0(js-yaml@4.3.2)(sass-embedded@2.3.0)(sass@2.3.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     optionalDependencies:
       sass: 2.3.0
       sass-embedded: 2.3.0
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     transitivePeerDependencies:
       - js-yaml
       - supports-color
@@ -11845,126 +11838,126 @@ snapshots:
     dependencies:
       loose-envify: 1.4.0
 
-  schema-utils@4.8.3(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  schema-utils@4.8.3(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.21.0
       ajv-formats: 3.0.1(ajv@8.21.0)
       ajv-keywords: 5.2.0(ajv@8.21.0)
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     transitivePeerDependencies:
       - js-yaml
       - supports-color
       - webpack-cli
       - webpack-dev-server
 
-  schema-utils@4.8.7(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  schema-utils@4.8.7(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.21.0
       ajv-formats: 3.0.1(ajv@8.21.0)
       ajv-keywords: 5.2.0(ajv@8.21.0)
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     transitivePeerDependencies:
       - js-yaml
       - supports-color
       - webpack-cli
       - webpack-dev-server
 
-  schema-utils@4.8.7(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  schema-utils@4.8.7(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.21.0
       ajv-formats: 3.0.1(ajv@8.21.0)
       ajv-keywords: 5.2.0(ajv@8.21.0)
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     transitivePeerDependencies:
       - js-yaml
       - supports-color
       - webpack-cli
       - webpack-dev-server
 
-  schema-utils@4.8.7(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  schema-utils@4.8.7(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.21.0
       ajv-formats: 3.0.1(ajv@8.21.0)
       ajv-keywords: 5.2.0(ajv@8.21.0)
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     transitivePeerDependencies:
       - js-yaml
       - supports-color
       - webpack-cli
       - webpack-dev-server
 
-  schema-utils@4.8.7(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  schema-utils@4.8.7(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.21.0
       ajv-formats: 3.0.1(ajv@8.21.0)
       ajv-keywords: 5.2.0(ajv@8.21.0)
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     transitivePeerDependencies:
       - js-yaml
       - supports-color
       - webpack-cli
       - webpack-dev-server
 
-  schema-utils@4.8.8(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  schema-utils@4.8.8(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.21.0
       ajv-formats: 3.0.1(ajv@8.21.0)
       ajv-keywords: 5.2.0(ajv@8.21.0)
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     transitivePeerDependencies:
       - js-yaml
       - supports-color
       - webpack-cli
       - webpack-dev-server
 
-  schema-utils@4.8.8(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  schema-utils@4.8.8(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.21.0
       ajv-formats: 3.0.1(ajv@8.21.0)
       ajv-keywords: 5.2.0(ajv@8.21.0)
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     transitivePeerDependencies:
       - js-yaml
       - supports-color
       - webpack-cli
       - webpack-dev-server
 
-  schema-utils@4.8.8(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  schema-utils@4.8.8(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.21.0
       ajv-formats: 3.0.1(ajv@8.21.0)
       ajv-keywords: 5.2.0(ajv@8.21.0)
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     transitivePeerDependencies:
       - js-yaml
       - supports-color
       - webpack-cli
       - webpack-dev-server
 
-  schema-utils@4.8.8(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  schema-utils@4.8.8(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.21.0
       ajv-formats: 3.0.1(ajv@8.21.0)
       ajv-keywords: 5.2.0(ajv@8.21.0)
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     transitivePeerDependencies:
       - js-yaml
       - supports-color
@@ -12383,13 +12376,13 @@ snapshots:
 
   temp-dir@3.0.0: {}
 
-  terser-webpack-plugin@5.6.1(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  terser-webpack-plugin@5.6.1(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
-      schema-utils: 4.8.3(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      schema-utils: 4.8.3(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       terser: 5.51.4
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     optionalDependencies:
       postcss: 8.5.35
     transitivePeerDependencies:
@@ -12691,84 +12684,84 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  webpack-cli@7.3.4(js-yaml@4.3.2)(json5@2.2.3)(supports-color@5.5.0)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  webpack-cli@7.3.4(js-yaml@4.3.2)(json5@2.2.3)(supports-color@5.5.0)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 14.0.3
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
       webpack-merge: 6.0.1
     optionalDependencies:
       js-yaml: 4.3.2
       json5: 2.2.3
       webpack-bundle-analyzer: 5.4.3
-      webpack-dev-server: 6.4.1(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack@5.114.5)
+      webpack-dev-server: 6.5.0(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack@5.114.5)
     transitivePeerDependencies:
       - supports-color
     optional: true
 
-  webpack-cli@7.3.4(js-yaml@4.3.2)(json5@2.2.3)(supports-color@8.1.1)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  webpack-cli@7.3.4(js-yaml@4.3.2)(json5@2.2.3)(supports-color@8.1.1)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 14.0.3
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
       webpack-merge: 6.0.1
     optionalDependencies:
       js-yaml: 4.3.2
       json5: 2.2.3
       webpack-bundle-analyzer: 5.4.3
-      webpack-dev-server: 6.4.1(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack@5.114.5)
+      webpack-dev-server: 6.5.0(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack@5.114.5)
     transitivePeerDependencies:
       - supports-color
     optional: true
 
-  webpack-cli@7.3.4(js-yaml@5.5.0)(json5@2.2.3)(supports-color@5.5.0)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  webpack-cli@7.3.4(js-yaml@5.5.0)(json5@2.2.3)(supports-color@5.5.0)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 14.0.3
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
       webpack-merge: 6.0.1
     optionalDependencies:
       js-yaml: 5.5.0
       json5: 2.2.3
       webpack-bundle-analyzer: 5.4.3
-      webpack-dev-server: 6.4.1(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack@5.114.5)
+      webpack-dev-server: 6.5.0(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack@5.114.5)
     transitivePeerDependencies:
       - supports-color
 
-  webpack-cli@7.3.4(js-yaml@5.5.0)(json5@2.2.3)(supports-color@8.1.1)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  webpack-cli@7.3.4(js-yaml@5.5.0)(json5@2.2.3)(supports-color@8.1.1)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 14.0.3
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
       webpack-merge: 6.0.1
     optionalDependencies:
       js-yaml: 5.5.0
       json5: 2.2.3
       webpack-bundle-analyzer: 5.4.3
-      webpack-dev-server: 6.4.1(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack@5.114.5)
+      webpack-dev-server: 6.5.0(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack@5.114.5)
     transitivePeerDependencies:
       - supports-color
     optional: true
 
-  webpack-dev-middleware@8.9.1(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  webpack-dev-middleware@8.10.0(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       memfs: 4.80.1
       mime-db: 1.54.0
-      schema-utils: 4.8.7(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      schema-utils: 4.8.8(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
       ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
@@ -12779,13 +12772,13 @@ snapshots:
       - webpack-dev-server
     optional: true
 
-  webpack-dev-middleware@8.9.1(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  webpack-dev-middleware@8.10.0(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       memfs: 4.80.1
       mime-db: 1.54.0
-      schema-utils: 4.8.7(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      schema-utils: 4.8.8(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
       ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
@@ -12796,13 +12789,13 @@ snapshots:
       - webpack-dev-server
     optional: true
 
-  webpack-dev-middleware@8.9.1(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  webpack-dev-middleware@8.10.0(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       memfs: 4.80.1
       mime-db: 1.54.0
-      schema-utils: 4.8.7(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      schema-utils: 4.8.8(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
       ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
@@ -12813,13 +12806,13 @@ snapshots:
       - webpack-dev-server
     optional: true
 
-  webpack-dev-middleware@8.9.1(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  webpack-dev-middleware@8.10.0(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       memfs: 4.80.1
       mime-db: 1.54.0
-      schema-utils: 4.8.7(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      schema-utils: 4.8.8(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
       ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
@@ -12829,17 +12822,17 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  webpack-dev-server-waitpage@3.0.0(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  webpack-dev-server-waitpage@3.0.0(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       ejs: 3.1.10
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     transitivePeerDependencies:
       - js-yaml
       - supports-color
       - webpack-cli
       - webpack-dev-server
 
-  webpack-dev-server@6.4.1(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack@5.114.5):
+  webpack-dev-server@6.5.0(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack@5.114.5):
     dependencies:
       '@types/connect-history-api-fallback': 1.5.4
       '@types/express': 5.0.6
@@ -12856,14 +12849,14 @@ snapshots:
       open: 11.0.4
       parseurl: 1.3.3
       picomatch: 4.0.7
-      schema-utils: 4.8.7(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      schema-utils: 4.8.8(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       serve-index: 1.9.2(supports-color@5.5.0)
       watchpack: 2.8.1
-      webpack-dev-middleware: 8.9.1(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      webpack-dev-middleware: 8.10.0(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       ws: 8.23.4
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
-      webpack-cli: 7.3.4(js-yaml@4.3.2)(json5@2.2.3)(supports-color@5.5.0)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
+      webpack-cli: 7.3.4(js-yaml@4.3.2)(json5@2.2.3)(supports-color@5.5.0)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.5.0)(webpack@5.114.5)
     transitivePeerDependencies:
       - bufferutil
       - js-yaml
@@ -12871,7 +12864,7 @@ snapshots:
       - utf-8-validate
     optional: true
 
-  webpack-dev-server@6.4.1(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack@5.114.5):
+  webpack-dev-server@6.5.0(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack@5.114.5):
     dependencies:
       '@types/connect-history-api-fallback': 1.5.4
       '@types/express': 5.0.6
@@ -12888,14 +12881,14 @@ snapshots:
       open: 11.0.4
       parseurl: 1.3.3
       picomatch: 4.0.7
-      schema-utils: 4.8.7(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      schema-utils: 4.8.8(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       serve-index: 1.9.2(supports-color@8.1.1)
       watchpack: 2.8.1
-      webpack-dev-middleware: 8.9.1(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      webpack-dev-middleware: 8.10.0(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       ws: 8.23.4
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
-      webpack-cli: 7.3.4(js-yaml@4.3.2)(json5@2.2.3)(supports-color@8.1.1)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
+      webpack-cli: 7.3.4(js-yaml@4.3.2)(json5@2.2.3)(supports-color@8.1.1)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.5.0)(webpack@5.114.5)
     transitivePeerDependencies:
       - bufferutil
       - js-yaml
@@ -12903,7 +12896,7 @@ snapshots:
       - utf-8-validate
     optional: true
 
-  webpack-dev-server@6.4.1(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack@5.114.5):
+  webpack-dev-server@6.5.0(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack@5.114.5):
     dependencies:
       '@types/connect-history-api-fallback': 1.5.4
       '@types/express': 5.0.6
@@ -12920,14 +12913,14 @@ snapshots:
       open: 11.0.4
       parseurl: 1.3.3
       picomatch: 4.0.7
-      schema-utils: 4.8.7(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      schema-utils: 4.8.8(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       serve-index: 1.9.2(supports-color@5.5.0)
       watchpack: 2.8.1
-      webpack-dev-middleware: 8.9.1(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      webpack-dev-middleware: 8.10.0(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       ws: 8.23.4
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
-      webpack-cli: 7.3.4(js-yaml@5.5.0)(json5@2.2.3)(supports-color@5.5.0)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
+      webpack-cli: 7.3.4(js-yaml@5.5.0)(json5@2.2.3)(supports-color@5.5.0)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.5.0)(webpack@5.114.5)
     transitivePeerDependencies:
       - bufferutil
       - js-yaml
@@ -12935,7 +12928,7 @@ snapshots:
       - utf-8-validate
     optional: true
 
-  webpack-dev-server@6.4.1(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack@5.114.5):
+  webpack-dev-server@6.5.0(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack@5.114.5):
     dependencies:
       '@types/connect-history-api-fallback': 1.5.4
       '@types/express': 5.0.6
@@ -12952,14 +12945,14 @@ snapshots:
       open: 11.0.4
       parseurl: 1.3.3
       picomatch: 4.0.7
-      schema-utils: 4.8.7(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      schema-utils: 4.8.8(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       serve-index: 1.9.2(supports-color@8.1.1)
       watchpack: 2.8.1
-      webpack-dev-middleware: 8.9.1(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      webpack-dev-middleware: 8.10.0(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       ws: 8.23.4
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
-      webpack-cli: 7.3.4(js-yaml@5.5.0)(json5@2.2.3)(supports-color@8.1.1)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
+      webpack-cli: 7.3.4(js-yaml@5.5.0)(json5@2.2.3)(supports-color@8.1.1)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.5.0)(webpack@5.114.5)
     transitivePeerDependencies:
       - bufferutil
       - js-yaml
@@ -12974,7 +12967,7 @@ snapshots:
 
   webpack-sources@3.8.1: {}
 
-  webpack@5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1):
+  webpack@5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0):
     dependencies:
       '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
@@ -12987,13 +12980,13 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.12
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.3(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
-      schema-utils: 4.8.8(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      minimizer-webpack-plugin: 5.16.3(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
+      schema-utils: 4.8.8(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       tapable: 2.3.6
       watchpack: 2.8.1
       webpack-sources: 3.8.1
     optionalDependencies:
-      webpack-cli: 7.3.4(js-yaml@4.3.2)(json5@2.2.3)(supports-color@5.5.0)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      webpack-cli: 7.3.4(js-yaml@4.3.2)(json5@2.2.3)(supports-color@5.5.0)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.5.0)(webpack@5.114.5)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
@@ -13015,7 +13008,7 @@ snapshots:
       - uglify-js
       - webpack-dev-server
 
-  webpack@5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1):
+  webpack@5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0):
     dependencies:
       '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
@@ -13028,13 +13021,13 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.12
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.3(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
-      schema-utils: 4.8.8(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      minimizer-webpack-plugin: 5.16.3(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
+      schema-utils: 4.8.8(js-yaml@4.3.2)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       tapable: 2.3.6
       watchpack: 2.8.1
       webpack-sources: 3.8.1
     optionalDependencies:
-      webpack-cli: 7.3.4(js-yaml@4.3.2)(json5@2.2.3)(supports-color@8.1.1)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      webpack-cli: 7.3.4(js-yaml@4.3.2)(json5@2.2.3)(supports-color@8.1.1)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.5.0)(webpack@5.114.5)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
@@ -13056,7 +13049,7 @@ snapshots:
       - uglify-js
       - webpack-dev-server
 
-  webpack@5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1):
+  webpack@5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0):
     dependencies:
       '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
@@ -13069,13 +13062,13 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.12
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.3(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
-      schema-utils: 4.8.8(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      minimizer-webpack-plugin: 5.16.3(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
+      schema-utils: 4.8.8(js-yaml@5.5.0)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       tapable: 2.3.6
       watchpack: 2.8.1
       webpack-sources: 3.8.1
     optionalDependencies:
-      webpack-cli: 7.3.4(js-yaml@5.5.0)(json5@2.2.3)(supports-color@5.5.0)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      webpack-cli: 7.3.4(js-yaml@5.5.0)(json5@2.2.3)(supports-color@5.5.0)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.5.0)(webpack@5.114.5)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
@@ -13097,7 +13090,7 @@ snapshots:
       - uglify-js
       - webpack-dev-server
 
-  webpack@5.114.5(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1):
+  webpack@5.114.5(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0):
     dependencies:
       '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
@@ -13110,13 +13103,13 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.12
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.3(@napi-rs/image@1.16.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
-      schema-utils: 4.8.8(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      minimizer-webpack-plugin: 5.16.3(@napi-rs/image@1.17.1)(js-yaml@5.5.0)(postcss@8.5.35)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
+      schema-utils: 4.8.8(js-yaml@5.5.0)(supports-color@8.1.1)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       tapable: 2.3.6
       watchpack: 2.8.1
       webpack-sources: 3.8.1
     optionalDependencies:
-      webpack-cli: 7.3.4(js-yaml@5.5.0)(json5@2.2.3)(supports-color@8.1.1)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.4.1)(webpack@5.114.5)
+      webpack-cli: 7.3.4(js-yaml@5.5.0)(json5@2.2.3)(supports-color@8.1.1)(webpack-bundle-analyzer@5.4.3)(webpack-dev-server@6.5.0)(webpack@5.114.5)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
@@ -13138,14 +13131,14 @@ snapshots:
       - uglify-js
       - webpack-dev-server
 
-  webpackbar@7.0.0(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)(webpack@5.114.5):
+  webpackbar@7.0.0(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
     dependencies:
       ansis: 3.17.0
       consola: 3.4.2
       pretty-time: 1.1.0
       std-env: 3.10.0
     optionalDependencies:
-      webpack: 5.114.5(@napi-rs/image@1.16.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.4.1)
+      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
     transitivePeerDependencies:
       - js-yaml
       - supports-color

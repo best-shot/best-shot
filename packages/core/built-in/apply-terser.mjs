@@ -54,27 +54,33 @@ export function apply({
         { module: useModule },
       );
 
-      // webpack 5.113's built-in minimizer already uses TerserPlugin's
-      // `terserMinify` for JS, so no manual minimizer is needed by default.
-      // Feed terser-compatible options through `minimizeOptions.javascript`
-      // and let the built-in pool handle JS together with CSS/HTML/JSON.
+      // webpack's built-in minimizer already minifies JS with its own
+      // terser-ported implementation, so no manual minimizer is needed by
+      // default. Feed terser-compatible options through
+      // `minimizeOptions.javascript` and let the built-in pool handle JS
+      // together with CSS/HTML/JSON.
       let javascript = terserOptions;
-      // `'plugin'` keeps the pre-0.14.4 explicit TerserPlugin path available
-      // as a transition escape hatch while projects migrate to the built-in
-      // minimizer. Mini builds always need the plugin to exclude
-      // `miniprogram_npm`, which the built-in minimizer cannot express.
+      // `'plugin'` keeps the explicit `minimizer-webpack-plugin` +
+      // `terserMinify` path available as a transition escape hatch while
+      // projects migrate to the built-in minimizer. Mini builds always need
+      // the explicit minimizer to exclude `miniprogram_npm`, which the
+      // built-in minimizer cannot express.
       const isTerserPluginRequired =
         mini !== undefined || javascriptMinifier === 'plugin';
 
       if (isTerserPluginRequired) {
-        const { default: TerserPlugin } = await import('terser-webpack-plugin');
+        const { default: MinimizerPlugin } =
+          await import('minimizer-webpack-plugin');
 
         javascript = false;
-        chain.optimization.minimizer('terser').use(TerserPlugin, [
+        chain.optimization.minimizer('terser').use(MinimizerPlugin, [
           {
             extractComments: false,
             parallel: os.cpus().length - 1,
-            terserOptions,
+            minify: {
+              implementation: MinimizerPlugin.terserMinify,
+              options: terserOptions,
+            },
           },
         ]);
       }
@@ -94,7 +100,7 @@ export const schema = {
     enum: ['builtin', 'plugin'],
     default: 'builtin',
     description:
-      "Use webpack's built-in JS minimizer ('builtin') or register terser-webpack-plugin explicitly ('plugin')",
+      "Use webpack's built-in JS minimizer ('builtin') or register minimizer-webpack-plugin with terserMinify explicitly ('plugin')",
   },
   terser: {
     title: 'terserOptions',

@@ -75,12 +75,12 @@ test('JS minimizer uses built-in path, mini keeps terser', async (t) => {
   t.is(miniConfig.optimization.minimizeOptions.javascript, false);
   t.true(
     miniConfig.optimization.minimizer.some(
-      (item) => item?.constructor?.name === 'TerserPlugin',
+      (item) => item?.constructor?.name === 'MinimizerPlugin',
     ),
   );
 });
 
-test('JS minimizer can opt into legacy terser plugin path', async (t) => {
+test('JS minimizer can opt into explicit minimizer-webpack-plugin path', async (t) => {
   const chain = await new BestShot().setup({
     mode: 'production',
     config: { javascriptMinifier: 'plugin' },
@@ -88,11 +88,12 @@ test('JS minimizer can opt into legacy terser plugin path', async (t) => {
   const config = chain.toConfig();
   t.is(config.optimization.minimizeOptions.javascript, false);
   const plugin = config.optimization.minimizer.find(
-    (item) => item?.constructor?.name === 'TerserPlugin',
+    (item) => item?.constructor?.name === 'MinimizerPlugin',
   );
   t.truthy(plugin);
   t.is(plugin.options.extractComments, false);
   t.true(plugin.options.parallel >= 0);
+  t.is(plugin.options.minimizer.implementation.name, 'terserMinify');
   t.is(plugin.options.minimizer.options.compress.passes, 2);
 });
 

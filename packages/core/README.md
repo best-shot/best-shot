@@ -16,7 +16,7 @@ This tool includes the following packages:
 
 - @umijs/case-sensitive-paths-webpack-plugin
 - clean-webpack-plugin
-- terser-webpack-plugin
+- minimizer-webpack-plugin
 - webpack-chain
 
 Static file copying uses webpack's built-in `output.copy`.
@@ -51,8 +51,8 @@ new BestShot().setup({
 
 ## JavaScript minifier
 
-By default JavaScript is minified by webpack's built-in minimizer. To keep the
-legacy explicit `terser-webpack-plugin` path while migrating, set
+By default JavaScript is minified by webpack's built-in minimizer. To register
+`minimizer-webpack-plugin` with its `terserMinify` explicitly instead, set
 `javascriptMinifier` to `'plugin'`:
 
 ```mjs

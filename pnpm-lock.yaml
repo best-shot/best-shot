@@ -453,15 +453,15 @@ importers:
       ext-to-regexp:
         specifier: 'catalog:'
         version: 0.1.0
+      minimizer-webpack-plugin:
+        specifier: ^5.16.3
+        version: 5.16.3(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       slash:
         specifier: ^5.1.0
         version: 5.1.0
       slash-to-regexp:
         specifier: 'catalog:'
         version: 0.2.0
-      terser-webpack-plugin:
-        specifier: ^5.6.1
-        version: 5.6.1(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
       webpack:
         specifier: 'catalog:'
         version: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
@@ -5950,49 +5950,6 @@ packages:
   temp-dir@3.0.0:
     resolution: {integrity: sha512-nHc6S/bwIilKHNRgK/3jlhDoIHcp45YgyiwcAk46Tr0LfEqGBVpmiAyuiuxeVE44m3mXnEeVhaipLOEWmH+Njw==}
     engines: {node: '>=14.16'}
-
-  terser-webpack-plugin@5.6.1:
-    resolution: {integrity: sha512-201R5j+sJpK8nFWwKVyNfZot8FaJbLZDq5evriVzbV1wDtSXDjRUDRfJzHpAaxFDMEhsZL1QkeqM61wgsS3KaQ==}
-    engines: {node: '>= 10.13.0'}
-    peerDependencies:
-      '@minify-html/node': '*'
-      '@swc/core': '*'
-      '@swc/css': '*'
-      '@swc/html': '*'
-      clean-css: '*'
-      cssnano: '*'
-      csso: '*'
-      esbuild: '*'
-      html-minifier-terser: '*'
-      lightningcss: '*'
-      postcss: '*'
-      uglify-js: '*'
-      webpack: ^5.1.0
-    peerDependenciesMeta:
-      '@minify-html/node':
-        optional: true
-      '@swc/core':
-        optional: true
-      '@swc/css':
-        optional: true
-      '@swc/html':
-        optional: true
-      clean-css:
-        optional: true
-      cssnano:
-        optional: true
-      csso:
-        optional: true
-      esbuild:
-        optional: true
-      html-minifier-terser:
-        optional: true
-      lightningcss:
-        optional: true
-      postcss:
-        optional: true
-      uglify-js:
-        optional: true
 
   terser@5.51.4:
     resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
@@ -12375,21 +12332,6 @@ snapshots:
       yallist: 5.0.0
 
   temp-dir@3.0.0: {}
-
-  terser-webpack-plugin@5.6.1(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5):
-    dependencies:
-      '@jridgewell/trace-mapping': 0.3.31
-      jest-worker: 27.5.1
-      schema-utils: 4.8.3(js-yaml@4.3.2)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)(webpack@5.114.5)
-      terser: 5.51.4
-      webpack: 5.114.5(@napi-rs/image@1.17.1)(js-yaml@4.3.2)(postcss@8.5.35)(supports-color@5.5.0)(webpack-cli@7.3.4)(webpack-dev-server@6.5.0)
-    optionalDependencies:
-      postcss: 8.5.35
-    transitivePeerDependencies:
-      - js-yaml
-      - supports-color
-      - webpack-cli
-      - webpack-dev-server
 
   terser@5.51.4:
     dependencies:

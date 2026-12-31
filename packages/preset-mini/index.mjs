@@ -52,20 +52,27 @@ export function apply({
     const minimize = chain.optimization.get('minimize');
 
     if (minimize) {
-      chain.optimization.minimizer('terser').tap(([options]) => [
-        {
-          exclude: /miniprogram_npm/,
-          ...options,
-          terserOptions: {
-            ...options.terserOptions,
-            compress: {
-              ...options.terserOptions?.compress,
-              drop_console: false,
+      chain.optimization.minimizer('terser').tap(([options]) => {
+        const minimizerOptions = options.minify.options;
+
+        return [
+          {
+            exclude: /miniprogram_npm/,
+            ...options,
+            minify: {
+              ...options.minify,
+              options: {
+                ...minimizerOptions,
+                compress: {
+                  ...minimizerOptions.compress,
+                  drop_console: false,
+                },
+                module: Module,
+              },
             },
-            module: Module,
           },
-        },
-      ]);
+        ];
+      });
     }
 
     // `experiments.layers` became stable in webpack 5.102; layers are enabled

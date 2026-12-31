@@ -40,7 +40,7 @@
     "postcss-loader": "^8.2.2",
     "postcss-preset-evergreen": "^0.8.5",
     "resolve-url-loader": "^5.0.0",
-    "sass-embedded": "^2.2.0",
+    "sass-embedded": "^2.3.0",
     "sass-loader": "^17.2.0",
     "settingz": "catalog:"
   },

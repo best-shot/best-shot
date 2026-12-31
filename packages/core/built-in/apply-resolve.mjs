@@ -31,11 +31,11 @@ function To(url, cwd) {
 
 export function apply({
   cwd,
-  config: { replace = [], resolve= {} },
+  config: { replace = [], resolve: resolveConfig = {} },
 }) {
   return async (chain) => {
-    if (notEmpty(resolve)) {
-      chain.resolve.merge(resolve);
+    if (notEmpty(resolveConfig)) {
+      chain.resolve.merge(resolveConfig);
     }
 
     const watch = chain.get('watch');

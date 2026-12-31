@@ -1,3 +1,5 @@
+import { resolve } from 'node:path';
+
 import WebpackChain from '@best-shot/webpack-chain';
 
 import { cachePath } from './utils.mjs';
@@ -19,7 +21,7 @@ export class CoreChain extends BaseChain {
   constructor({ name, context }) {
     super();
 
-    this.name(name).context(context);
+    this.name(name).context(resolve(context));
 
     this.temp = [];
 

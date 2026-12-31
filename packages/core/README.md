@@ -14,7 +14,7 @@ Create 'best-shot' config chain.
 
 This tool includes the following packages:
 
-- case-sensitive-paths-webpack-plugin
+- @umijs/case-sensitive-paths-webpack-plugin
 - clean-webpack-plugin
 - terser-webpack-plugin
 - webpack-chain

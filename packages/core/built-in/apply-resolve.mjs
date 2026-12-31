@@ -42,7 +42,7 @@ export function apply({
 
     if (!watch) {
       const CaseSensitivePathsPlugin =
-        await import('case-sensitive-paths-webpack-plugin').then(
+        await import('@umijs/case-sensitive-paths-webpack-plugin').then(
           ({ default: Plugin }) => Plugin,
         );
       chain.plugin('case-sensitive-paths').use(CaseSensitivePathsPlugin);
